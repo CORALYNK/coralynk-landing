@@ -1,0 +1,57 @@
+/* Buttons: .btn with .btn--primary or .btn--secondary. */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-height: 2.75rem;
+    min-width: 44px;
+    padding: var(--space-3) var(--space-5);
+    border: var(--border-light);
+    border-radius: var(--radius-pill);
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-snug);
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        transform 150ms ease,
+        box-shadow 150ms ease,
+        filter 150ms ease,
+        background-color 150ms ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-soft-hover);
+}
+
+.btn:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-ring-offset);
+}
+
+.btn--primary {
+    border-color: transparent;
+    background: var(--gradient-button);
+    color: var(--color-white);
+    font-weight: 700;
+    box-shadow: var(--shadow-soft);
+}
+
+.btn--primary:hover,
+.btn--primary:focus-visible {
+    filter: brightness(1.08);
+}
+
+.btn--secondary {
+    background-color: var(--color-white);
+    color: var(--color-ink);
+    font-weight: 500;
+}
+
+.btn--secondary:hover,
+.btn--secondary:focus-visible {
+    background-color: var(--tint-pink-1);
+}

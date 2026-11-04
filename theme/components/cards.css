@@ -1,0 +1,41 @@
+/* Card: modifiers only set --card-gradient. Icon, text and action are content slots. */
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    height: 100%;
+    padding: var(--space-6);
+    border: var(--border-light);
+    border-radius: var(--radius-card);
+    background: var(--card-gradient, var(--color-white));
+    box-shadow: var(--shadow-soft);
+}
+
+.card--pink {
+    --card-gradient: var(--gradient-card-pink);
+}
+
+.card--lavender {
+    --card-gradient: var(--gradient-card-lavender);
+}
+
+.card--blue {
+    --card-gradient: var(--gradient-card-blue);
+}
+
+.card__icon {
+    width: 4rem;
+    height: 4rem;
+    object-fit: contain;
+}
+
+.card__text {
+    font-size: var(--font-size-lg);
+    line-height: var(--line-height-body);
+}
+
+/* Pushes the button to the bottom so cards of equal height align their actions */
+.card__action {
+    align-self: flex-start;
+    margin-top: auto;
+}

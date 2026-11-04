@@ -1,0 +1,33 @@
+/* Icons: inline SVG using <use href="#icon-...">, colored by currentColor. */
+.icon {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 1.25em;
+    height: 1.25em;
+    fill: currentColor;
+    vertical-align: middle;
+}
+
+.icon--arrow {
+    width: 1.125em;
+    height: 1.125em;
+}
+
+.icon--check {
+    color: var(--color-green);
+}
+
+.icon--sm {
+    width: 1em;
+    height: 1em;
+}
+
+.icon--lg {
+    width: 1.75em;
+    height: 1.75em;
+}
+
+.icon--xl {
+    width: 2.5em;
+    height: 2.5em;
+}

@@ -1,0 +1,16 @@
+/* Gradient_Highlight: solid color fallback first, gradient fill where background-clip: text is supported. Large_Text only. */
+.gradient-text {
+    color: var(--color-coral-text);
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .gradient-text {
+        background: var(--gradient-text-coral);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+    }
+}

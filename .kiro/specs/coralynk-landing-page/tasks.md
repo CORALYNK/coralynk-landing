@@ -42,25 +42,25 @@ Build the static v0 landing page in plain HTML, CSS and JS. Tokens and base styl
     - `@import` all files in the documented order from the design, with a comment per group
     - _Requirements: 2.1, 2.2, 2.3_
 
-- [ ] 2. Build reusable components
-  - [ ] 2.1 Create `theme/components/buttons.css`
+- [x] 2. Build reusable components
+  - [x] 2.1 Create `theme/components/buttons.css`
     - `.btn`, `.btn--primary` (gradient button token, white bold label) and `.btn--secondary` (white fill, light border, arrow icon)
     - Pill radius, `min-height: 2.75rem`, min width 44px
     - Hover and `:focus-visible` change within 150ms
     - _Requirements: 4.1, 4.2, 4.3, 4.5_
 
-  - [ ] 2.2 Create `theme/components/cards.css`
+  - [x] 2.2 Create `theme/components/cards.css`
     - `.card` with radius, border and soft shadow
     - `--card-gradient` set by `.card--pink`, `.card--lavender` and `.card--blue`
     - `.card__icon`, `.card__text`, `.card__action`
     - _Requirements: 7.7_
 
-  - [ ] 2.3 Create `theme/components/icons.css` and `theme/components/gradient-text.css`
+  - [x] 2.3 Create `theme/components/icons.css` and `theme/components/gradient-text.css`
     - `.icon`, `.icon--arrow`, `.icon--check` and size modifiers inheriting `currentColor`
     - `.gradient-text` with solid `color` fallback, `background-clip: text`, transparent fill
     - _Requirements: 1.12, 1.13, 2.4_
 
-  - [ ] 2.4 Create `theme/components/reveal.css`
+  - [x] 2.4 Create `theme/components/reveal.css`
     - `.reveal` (opacity and translate) and `.is-visible`, transition at most 600ms
     - Hidden state applies only to `.reveal`, so no-JS users see everything
     - _Requirements: 14.5, 14.6_
