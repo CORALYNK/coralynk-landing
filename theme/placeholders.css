@@ -1,0 +1,50 @@
+/* Single location for missing assets. Swap `none` for url("../assets/img/<file>") to use a final asset. */
+:root {
+    --asset-phone-breathe: none;
+    --asset-phone-journal: none;
+    --asset-badge-google-play: none;
+    --asset-badge-app-store: none;
+}
+
+.asset-slot {
+    background-color: var(--color-placeholder);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius-card);
+}
+
+.asset-slot--phone {
+    aspect-ratio: 9 / 19;
+}
+
+.asset-slot--phone:nth-child(odd) {
+    background-image: var(--asset-phone-breathe);
+}
+
+.asset-slot--phone:nth-child(even) {
+    background-image: var(--asset-phone-journal);
+}
+
+/* Store badges: label shows only while the asset is a placeholder */
+.store-badge {
+    background-color: var(--color-placeholder);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.store-badge[aria-label*="Google Play"] {
+    background-image: var(--asset-badge-google-play);
+}
+
+.store-badge[aria-label*="App Store"] {
+    background-image: var(--asset-badge-app-store);
+}
+
+.store-badge::after {
+    content: attr(aria-label);
+    font-size: var(--font-size-sm);
+    color: var(--color-ink);
+}

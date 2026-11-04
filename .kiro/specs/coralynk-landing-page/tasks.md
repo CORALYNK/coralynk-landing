@@ -6,24 +6,24 @@ Build the static v0 landing page in plain HTML, CSS and JS. Tokens and base styl
 
 ## Tasks
 
-- [ ] 1. Set up design tokens and stylesheet structure
-  - [ ] 1.1 Create `theme/colors.css` with the Brand_Palette, ink, "-text" and "-button" shades, gradients and tint tokens
+- [x] 1. Set up design tokens and stylesheet structure
+  - [x] 1.1 Create `theme/colors.css` with the Brand_Palette, ink, "-text" and "-button" shades, gradients and tint tokens
     - Only file allowed to contain raw hex values
     - Use `color-mix(in srgb, ...)` for ink, shades and tints
     - Define `--gradient-coral-heat`, `--gradient-purple-heat`, `--gradient-text-coral`, `--gradient-button`, the three card gradients and the hero orb gradients
     - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.10, 1.12, 1.13_
 
-  - [ ] 1.2 Rewrite `theme/borders.css` with radius, border, shadow and focus ring tokens
+  - [x] 1.2 Rewrite `theme/borders.css` with radius, border, shadow and focus ring tokens
     - `--radius-card`, `--radius-pill`, `--radius-orb`, `--border-light`, `--shadow-soft`, `--shadow-soft-hover`, `--focus-ring`
     - _Requirements: 1.5, 1.10_
 
-  - [ ] 1.3 Create `theme/typography.css`
+  - [x] 1.3 Create `theme/typography.css`
     - `@font-face` for Google Sans (variable, static Bold fallback) and Monda with `font-display: swap`
     - Do not load Lavishly Yours
     - Font stack tokens, `rem`-based sizes with `clamp()` for headings, line heights, `.eyebrow`
     - _Requirements: 1.6, 13.6_
 
-  - [ ] 1.4 Create `theme/base.css` and `theme/layout.css`
+  - [x] 1.4 Create `theme/base.css` and `theme/layout.css`
     - Move the reset out of `index.css` into `base.css`
     - Put the dotted background on `body` with `background-repeat: repeat` and the `background` token color
     - Add `scroll-behavior: smooth` inside `prefers-reduced-motion: no-preference` and a global reduced-motion rule that removes transitions and animations
@@ -32,13 +32,13 @@ Build the static v0 landing page in plain HTML, CSS and JS. Tokens and base styl
     - Remove the old `.full-screen-height` rule if unused
     - _Requirements: 1.7, 2.7, 3.6, 3.9, 5.5, 13.1, 13.4, 13.5, 13.6, 14.3_
 
-  - [ ] 1.5 Create `theme/placeholders.css`
+  - [x] 1.5 Create `theme/placeholders.css`
     - `:root` block with `--asset-phone-breathe`, `--asset-phone-journal`, `--asset-badge-google-play`, `--asset-badge-app-store` set to `none`
     - `.asset-slot` and `.asset-slot--phone` with `--color-placeholder` fill, `aspect-ratio` and `background-image` from the asset tokens
     - Badge placeholder label via `::after`
     - _Requirements: 1.9, 12.2, 12.4, 12.5_
 
-  - [ ] 1.6 Rewrite `theme/index.css` as the single entry point
+  - [x] 1.6 Rewrite `theme/index.css` as the single entry point
     - `@import` all files in the documented order from the design, with a comment per group
     - _Requirements: 2.1, 2.2, 2.3_
 

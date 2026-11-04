@@ -1,0 +1,14 @@
+/* Radius, border, shadow and focus tokens. */
+:root {
+    --radius-card: 1.75rem;
+    --radius-pill: 999px;
+    --radius-orb: 50%;
+
+    --border-light: 1px solid color-mix(in srgb, var(--color-ink) 10%, transparent);
+
+    --shadow-soft: 0 0.5rem 2rem color-mix(in srgb, var(--color-ink) 8%, transparent);
+    --shadow-soft-hover: 0 0.75rem 2.5rem color-mix(in srgb, var(--color-ink) 14%, transparent);
+
+    --focus-ring: 0.1875rem solid var(--color-blue);
+    --focus-ring-offset: 0.1875rem;
+}

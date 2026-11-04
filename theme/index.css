@@ -1,16 +1,26 @@
-* {
-    padding: 0;
-    margin: 0;
-}
+/* Single entry point. Order matters: later layers rely on earlier ones. */
 
-header {
-    background-image: url("../assets/img/dotted-white-bg.png");
-    background-repeat: 2;
-}
+/* 1. Tokens */
+@import url("colors.css");
+@import url("borders.css");
 
+/* 2. Base, type, layout, placeholders */
+@import url("base.css");
+@import url("typography.css");
+@import url("layout.css");
+@import url("placeholders.css");
 
-.full-screen-height {
+/* 3. Reusable components */
+@import url("components/buttons.css");
+@import url("components/cards.css");
+@import url("components/icons.css");
+@import url("components/gradient-text.css");
+@import url("components/reveal.css");
 
-    height: 100vh;
-
-}
+/* 4. Sections, one file each */
+@import url("sections/nav.css");
+@import url("sections/hero.css");
+@import url("sections/pillars.css");
+@import url("sections/connected.css");
+@import url("sections/values.css");
+@import url("sections/closing.css");

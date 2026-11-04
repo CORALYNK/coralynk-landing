@@ -1,0 +1,52 @@
+/* Color tokens. The only file allowed to contain raw hex values. */
+:root {
+    /* Brand_Palette */
+    --color-coral: #FB6C74;
+    --color-heat: #FE597B;
+    --color-purple: #9A66EA;
+    --color-blue: #5274F4;
+    --color-green: #37E29F;
+    --color-placeholder: #B0B0B0;
+    --color-background: #F6F6F6;
+
+    /* Helpers for mixing */
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+
+    /* Near-black text color with a faint brand hue (Open Item 3) */
+    --color-ink: color-mix(in srgb, var(--color-purple) 12%, var(--color-black));
+
+    /* Darker shades for Large_Text gradient fills (Open Item 10) */
+    --color-coral-text: color-mix(in srgb, var(--color-coral) 80%, var(--color-ink));
+    --color-heat-text: color-mix(in srgb, var(--color-heat) 80%, var(--color-ink));
+
+    /* Darker shades for fills behind white labels (Open Item 10) */
+    --color-coral-button: color-mix(in srgb, var(--color-coral) 85%, var(--color-ink));
+    --color-heat-button: color-mix(in srgb, var(--color-heat) 85%, var(--color-ink));
+
+    /* Brand gradients (decorative fills) */
+    --gradient-coral-heat: linear-gradient(90deg, var(--color-coral), var(--color-heat));
+    --gradient-purple-heat: linear-gradient(90deg, var(--color-purple), var(--color-heat));
+
+    /* Gradient_Highlight text and Primary_Button fill */
+    --gradient-text-coral: linear-gradient(90deg, var(--color-coral-text), var(--color-heat-text));
+    --gradient-button: linear-gradient(90deg, var(--color-coral-button), var(--color-heat-button));
+
+    /* Tints */
+    --tint-pink-1: color-mix(in srgb, var(--color-coral) 18%, var(--color-white));
+    --tint-pink-2: color-mix(in srgb, var(--color-heat) 24%, var(--color-white));
+    --tint-lavender-1: color-mix(in srgb, var(--color-purple) 18%, var(--color-white));
+    --tint-lavender-2: color-mix(in srgb, var(--color-purple) 50%, var(--tint-pink-1));
+    --tint-blue-1: color-mix(in srgb, var(--color-blue) 16%, var(--color-white));
+    --tint-blue-2: color-mix(in srgb, var(--color-blue) 28%, var(--color-white));
+
+    /* Pillars_Section card gradients */
+    --gradient-card-pink: linear-gradient(135deg, var(--tint-pink-1), var(--tint-pink-2));
+    --gradient-card-lavender: linear-gradient(135deg, var(--tint-lavender-1), var(--tint-lavender-2));
+    --gradient-card-blue: linear-gradient(135deg, var(--tint-blue-1), var(--tint-blue-2));
+
+    /* Hero orbs */
+    --gradient-orb-pink: radial-gradient(circle at 30% 30%, var(--tint-pink-2), var(--tint-pink-1) 60%, transparent 100%);
+    --gradient-orb-lavender: radial-gradient(circle at 30% 30%, var(--tint-lavender-2), var(--tint-lavender-1) 60%, transparent 100%);
+    --gradient-orb-blue: radial-gradient(circle at 30% 30%, var(--tint-blue-2), var(--tint-blue-1) 60%, transparent 100%);
+}
