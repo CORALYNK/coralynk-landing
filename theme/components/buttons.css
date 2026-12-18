@@ -1,3 +1,5 @@
+@import url('../colors.css');
+
 /* Buttons: .btn with .btn--primary or .btn--secondary. */
 .btn {
     display: inline-flex;
@@ -10,13 +12,16 @@
     border: var(--border-light);
     border-radius: var(--radius-pill);
     font-family: var(--font-body);
-    font-size: var(--font-size-base);
+    font-size: var(--font-size-xl);
     line-height: var(--line-height-snug);
     text-decoration: none;
+    background-color: var(--color-heat);
+    color: white;
+    padding: 20px;
     cursor: pointer;
     transition:
         transform 150ms ease,
-        box-shadow 150ms ease,
+        box-shadow 150ms ease,  
         filter 150ms ease,
         background-color 150ms ease;
 }
@@ -43,6 +48,65 @@
 .btn--primary:hover,
 .btn--primary:focus-visible {
     filter: brightness(1.08);
+}
+
+/* Hot: same coral > heat > purple sweep as .hot-gradient text, used as a fill */
+.btn--hot {
+    border-color: transparent;
+    background: linear-gradient(
+        90deg,
+        var(--color-coral),
+        var(--color-heat),
+        var(--color-purple)
+    );
+    background-size: 150% 100%;
+    background-position: 0% 50%;
+    color: var(--color-white);
+    font-weight: 700;
+    box-shadow: var(--shadow-soft);
+    transition:
+        transform 150ms ease,
+        box-shadow 150ms ease,
+        background-position 400ms ease;
+}
+
+.btn--hot:hover,
+.btn--outline-hot:hover,
+.btn--hot:focus-visible {
+    background-position: 100% 50%;
+}
+.btn--outline-hot {
+    background: white;
+    border: solid 3px var(--color-heat);
+
+    background-size: 150% 100%;
+    background-position: 0% 50%;
+    color: var(--color-heat);
+    font-weight: 600;
+    box-shadow: var(--shadow-soft);
+    transition:
+        transform 150ms ease,
+        box-shadow 150ms ease,
+        background-position 400ms ease;
+}
+
+.btn--outline-hot:hover {
+    border-color: transparent;
+    background: linear-gradient(
+        90deg,
+        var(--color-coral),
+        var(--color-heat),
+        var(--color-purple)
+    );
+    background-size: 150% 100%;
+    background-position: 0% 50%;
+    color: var(--color-white);
+    font-weight: 700;
+    box-shadow: var(--shadow-soft);
+    transition:
+        transform 150ms ease,
+        box-shadow 150ms ease,
+        background-position 400ms ease;
 }
 
 .btn--secondary {
