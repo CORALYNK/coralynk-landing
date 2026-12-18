@@ -1,0 +1,13 @@
+@import url('../colors.css');
+
+main {
+    background-color: white;
+}
+
+article {
+    min-height: 500px;
+    /* border: solid 5px rgb(0 0 0 / 0.1); */
+    border-radius: var(--radius-card);
+    padding: 20px;
+    background: var(--card-gradient, var(--gradient-card-pink));
+}

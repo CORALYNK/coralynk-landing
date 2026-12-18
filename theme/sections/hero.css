@@ -1,0 +1,26 @@
+header {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: var(--color-background);
+    background-image: url("../../assets/img/dotted-white-bg.png");
+    background-repeat: repeat;
+    height: 100vh;
+}
+
+header .content {
+    position: absolute;
+    width: 100%;
+    z-index: 2;
+}
+
+header div {
+    height: 100%;
+}
+
+header .row > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+

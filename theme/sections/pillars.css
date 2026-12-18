@@ -1,0 +1,82 @@
+.pillar-section {
+    /* min-height: 500px; */
+    padding-top: 80px;
+    min-height: 100vh;
+    display: flex;
+}
+
+/* Pillars_Section: three equal-height cards. Gradient comes from .card--pink / --lavender / --blue. */
+.pillars__header {
+    text-align: center;
+    margin: 0px 0 80px 0;
+}
+.pillars__title {
+    font-size: var(--font-size-h2);
+    font-weight: 500;
+    line-height: var(--line-height-tight);
+    margin: 20px 0 20px 0;
+}
+.pillars__subtitle {
+    margin-top: 0.75rem;
+    font-size: var(--font-size-lg);
+    color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}
+.pillars .row {
+    row-gap: 1.5rem;
+}
+/* Each column stretches in the flex row, so the article fills it to keep heights equal */
+.pillars .col-md-4 {
+    display: flex;
+}
+.pillar {
+    --pillar-accent: var(--color-coral-text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    gap: 1rem;
+    text-align: center;
+}
+.pillar.card--lavender {
+    --pillar-accent: color-mix(in srgb, var(--color-purple) 75%, var(--color-ink));
+}
+.pillar.card--blue {
+    --pillar-accent: color-mix(in srgb, var(--color-blue) 85%, var(--color-ink));
+}
+.pillar__icon {
+    width: min(100%, 13rem);
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+.pillar__title {
+    font-size: var(--font-size-h3);
+    font-weight: 500;
+    line-height: var(--line-height-tight);
+}
+.pillar__text {
+    max-width: 22rem;
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-body);
+    color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}
+/* Pushes the button to the bottom so actions line up across cards */
+.pillar__action {
+    display: inline-flex;
+    margin-top: auto;
+    padding: 0.75rem 1.5rem;
+    font-size: var(--font-size-base);
+    color: var(--pillar-accent);
+    text-decoration: none;
+}
+.pillar__action:hover,
+.pillar__action:focus-visible {
+    background-color: var(--color-white);
+    box-shadow: var(--shadow-soft-hover);
+}
+.pillar__arrow {
+    flex-shrink: 0;
+}

@@ -1,0 +1,45 @@
+
+nav {
+    display: flex;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+    position: fixed !important;
+    background-color: white;
+    border-bottom: solid rgba(0,0,0,0.05) 3px;
+    padding: 0px 50px 0px 50px;
+    height: 80px;
+    align-items: center;
+}
+
+nav .navbar-brand {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: row;   
+    align-items: center;
+    text-decoration: none;
+    font-size: 1.3em;
+}
+
+.navbar-nav {
+    flex-grow: 2;
+    display: flex;
+    height: 100%;
+}
+
+.nav-button {
+    height: calc(100% - 40px);
+    width: min(200px, 100%);
+}
+
+.navbar-nav li{
+    flex-grow: 1;
+    /* border: solid black 1px; */
+    height: 100%;
+    text-align: center;
+    align-content: center;
+}
+
+.navbar-nav li a {
+    text-decoration: none;
+}
