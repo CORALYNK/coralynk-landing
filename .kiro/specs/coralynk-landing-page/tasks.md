@@ -65,8 +65,8 @@ Build the static v0 landing page in plain HTML, CSS and JS. Tokens and base styl
     - Hidden state applies only to `.reveal`, so no-JS users see everything
     - _Requirements: 14.5, 14.6_
 
-- [ ] 3. Build the HTML skeleton
-  - [ ] 3.1 Rewrite `index.html` foundation
+- [x] 3. Build the HTML skeleton
+  - [x] 3.1 Rewrite `index.html` foundation
     - `lang="es"`, Spanish title containing "Coralynk", viewport meta, link only `theme/index.css`
     - `<script type="module" src="index.js">`
     - Hidden SVG sprite at the top of `body` with arrow, check, mini feature and value icons
@@ -74,27 +74,27 @@ Build the static v0 landing page in plain HTML, CSS and JS. Tokens and base styl
     - No inline `style` or inline event handlers
     - _Requirements: 2.3, 2.6, 3.1, 3.2, 3.7, 3.8, 5.5_
 
-- [ ] 4. Build the Nav_Bar
-  - [ ] 4.1 Add nav markup to `index.html`
+- [x] 4. Build the Nav_Bar
+  - [x] 4.1 Add nav markup to `index.html`
     - `a.nav-bar__brand` with `icon.png` (`alt=""`) and "CORALYNK" wordmark
     - `button.nav-bar__toggle` with `aria-expanded="false"`, `aria-controls="nav-menu"`, `aria-label="Abrir menú"`
     - `nav#nav-menu` with links "Inicio", "Producto", "Cómo funciona", "Sobre nosotros" pointing to `#inicio`, `#producto`, `#como-funciona`, `#nosotros`
     - `a.btn.btn--primary` "Comenzar" with `href="#"`
     - _Requirements: 4.4, 5.1, 5.2, 5.3, 5.4, 5.6_
 
-  - [ ] 4.2 Create `theme/sections/nav.css`
+  - [x] 4.2 Create `theme/sections/nav.css`
     - `position: sticky; top: 0`, Monda wordmark, mobile collapsed menu with `.is-open`, inline links from the Tablet breakpoint, `.is-scrolled` shadow
     - _Requirements: 5.6, 13.1, 13.2, 14.4_
 
-- [ ] 5. Build the Hero_Section
-  - [ ] 5.1 Add hero markup to `index.html`
+- [x] 5. Build the Hero_Section
+  - [x] 5.1 Add hero markup to `index.html`
     - `h1` "Un espacio donde puedes ser tú." with `span.gradient-text` on "ser tú."
     - Subtext, `a.btn.btn--primary` "Comenzar" with arrow
     - `ul.hero__features` with three `li.mini-feature`: "Respira" / "Calma tu mente", "Escribe" / "Ordena tus ideas", "Reflexiona" / "Nuevas perspectivas" (titles in `strong`, not headings)
     - `div.hero__visual` with `hero.png` (width, height, `alt`) and `aria-hidden` `.orb` spans
     - _Requirements: 3.3, 3.5, 6.1, 6.2, 6.3, 6.4, 6.5, 12.3, 12.6_
 
-  - [ ] 5.2 Create `theme/sections/hero.css`
+  - [x] 5.2 Create `theme/sections/hero.css`
     - Single column on mobile, two columns on desktop with text left and visual right
     - Desktop `min-height: calc(100vh - var(--nav-height))`
     - Positioned, blurred radial-gradient orbs, three mini features in a row on larger screens
