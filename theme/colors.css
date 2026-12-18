@@ -41,9 +41,9 @@
     --tint-blue-2: color-mix(in srgb, var(--color-blue) 28%, var(--color-white));
 
     /* Pillars_Section card gradients */
-    --gradient-card-pink: linear-gradient(135deg, var(--tint-pink-1), var(--tint-pink-2));
-    --gradient-card-lavender: linear-gradient(135deg, var(--tint-lavender-1), var(--tint-lavender-2));
-    --gradient-card-blue: linear-gradient(135deg, var(--tint-blue-1), var(--tint-blue-2));
+    --gradient-card-pink: linear-gradient(135deg, color-mix(in srgb, var(--tint-pink-1) 40%, var(--color-white)), color-mix(in srgb, var(--tint-pink-2) 60%, var(--color-white)));
+    --gradient-card-lavender: linear-gradient(135deg, color-mix(in srgb, var(--tint-lavender-1) 40%, var(--color-white)), color-mix(in srgb, var(--tint-lavender-2) 60%, var(--color-white)));
+    --gradient-card-blue: linear-gradient(135deg, color-mix(in srgb, var(--tint-blue-1) 40%, var(--color-white)), color-mix(in srgb, var(--tint-blue-2) 60%, var(--color-white)));
 
     /* Hero orbs */
     --gradient-orb-pink: radial-gradient(circle at 30% 30%, var(--tint-pink-2), var(--tint-pink-1) 60%, transparent 100%);
