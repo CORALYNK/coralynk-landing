@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap-grid.min.css" />
     
     <script type="module" src="index.js"></script>
+    <script type="module" src="lib/journal/dist/coralynk-journal.js"></script>
 </head>
 <body>
     <nav>
@@ -93,6 +94,25 @@
                         </article>
                     </div>
                 </div> 
+            </div>
+        </section>
+        <section class="journal-section" id="journal" aria-labelledby="journal-title">
+            <div class="container">
+                <div class="journal-section__header">
+                    <p class="journal-section__eyebrow eyebrow">Journal</p>
+                    <h2 class="journal-section__title" id="journal-title">Tu journal, físico y digital</h2>
+                    <p class="journal-section__subtitle">Arrastra una página o haz clic en un lado para pasarla.</p>
+                    
+                </div>
+                <div class="journal-section__book">
+                    <coralynk-journal start="closed-front" variant="gray"></coralynk-journal>
+                </div>
+ 
+                <div style="display: flex; justify-content: center; margin-top: 10px;">
+                     <button class="btn btn--outline-hot" style="width: auto;">
+                        Conseguir el mio
+                    </button>
+                </div>
             </div>
         </section>
         <!-- <section>

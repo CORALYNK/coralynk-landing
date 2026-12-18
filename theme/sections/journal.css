@@ -1,0 +1,25 @@
+/* Journal_Section: the <coralynk-journal> web component below the pillar cards. */
+.journal-section {
+    padding: 80px 0 120px;
+}
+.journal-section__header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.journal-section__title {
+    font-size: var(--font-size-h2);
+    font-weight: 500;
+    line-height: var(--line-height-tight);
+    margin: 20px 0 20px 0;
+}
+.journal-section__subtitle {
+    margin-top: 0.75rem;
+    font-size: var(--font-size-lg);
+    color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}
+/* No overflow: hidden here or on any ancestor. A turning page rises above and below the book and would be clipped. */
+.journal-section__book coralynk-journal {
+    display: block;
+    max-width: 960px;
+    margin: 0 auto;
+}
