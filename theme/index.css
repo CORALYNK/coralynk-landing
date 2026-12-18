@@ -20,6 +20,7 @@
 /* 4. Sections, one file each */
 @import url("sections/nav.css");
 @import url("sections/hero.css");
+@import url("sections/main.css");
 @import url("sections/pillars.css");
 @import url("sections/connected.css");
 @import url("sections/values.css");

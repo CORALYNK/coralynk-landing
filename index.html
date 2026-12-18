@@ -1,18 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coralynk - Descúbrenos</title>
+    <title>Coralynk - Un espacio donde puedes ser tú</title>
+    <link rel="icon" type="image/png" href="assets/img/icon.png">
     <link rel="stylesheet" href="theme/index.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap-grid.min.css" />
+    
+    <script type="module" src="index.js"></script>
 </head>
 <body>
+    <nav>
+        <a class="navbar-brand text-brand" href="#">
+            <img src="assets/img/icon.png" class="icon-small" alt="">
+            <span class="mx-4">Coralynk</span>
+            <ul class="navbar-nav">
+                <li>
+                    <a href="" class="text-base">Inicio</a>
+                </li>
+                <li>
+                    <a href="" class="text-base">Nosotros</a>
+                </li> 
+                <li>
+                    <a href="" class="text-base">Tienda</a>
+                </li>
+                <li>
+                    <button class="btn btn--hot nav-button">
+                        Comenzar
+                    </button>
+                </li>
+            </ul>
+        </a>
+    </nav>
     
-    <header class="full-screen-height">
-        
-    </header>
-    <main class="full-screen-height"></main>
-    <footer></footer>
+    <header class="flash-light-container">
+        <div class="flash-light-mask" id="flash-light"></div>
+        <div class="content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h1 class="text-hero">Un espacio diseñado <br><span class="hot-gradient">para tí</span></h1>
+                        
+                        <hr class="my-5" style="color: rgba(0,0,0,0.2);">
+                        
+                        <p class="text-base">Respira, escríbe, reflexiona u mantén lo que sientes, dentro y fuera de la pantalla. </p>
 
+                        <button class="btn btn--hot mt-5">
+                            Comenzar
+                        </button>
+
+                    </div>
+                    <div class="col-lg-6">
+                        <!-- <img src="assets/img/hero.png" alt="" style="position: absolute; width: 1000px;"> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="pillar-section">
+            <div class="container">
+                <div class="pillars__header">
+                    <p class="pillars__subtitle eyebrow">Siempre cerca de tí</p>
+                    <h2 class="pillars__title">Tres formas de conectar contigo</h2>
+                    <p class="pillars__subtitle">Un mismo espacio. Diferentes maneras de cuidarte.</p>
+                </div>
+                <!-- Cards -->
+                <div class="row pillars">
+                    <div class="col-lg-4">
+                        <article class="pillar card--pink">
+                            <img class="pillar__icon" src="assets/img/breathe-icon.png" width="724" height="724" alt="">
+                            <h3 class="pillar__title">Breathe</h3>
+                            <p class="pillar__text">Tómate un momento para respirar. Guías simples para volver al presente.</p>
+                            <a class="btn btn--secondary pillar__action" href="#">Conectar <svg class="pillar__arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                        </article>
+                    </div>
+                    <div class="col-lg-4">
+                        <article class="pillar card--lavender">
+                            <img class="pillar__icon" src="assets/img/journal-icon.png" width="724" height="724" alt="">
+                            <h3 class="pillar__title">Journal</h3>
+                            <p class="pillar__text">Escribe lo que sientes, sin juicios. Tus pensamientos siempre contigo.</p>
+                            <a class="btn btn--secondary pillar__action" href="#">Escribir <svg class="pillar__arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                        </article>
+                    </div>
+                    <div class="col-lg-4">
+                        <article class="pillar card--blue">
+                            <img class="pillar__icon" src="assets/img/reflect-icon.png" width="724" height="724" alt="">
+                            <h3 class="pillar__title">Reflect</h3>
+                            <p class="pillar__text">Habla con tu agente de IA. Organiza tus ideas y descubre nuevas perspectivas.</p>
+                            <a class="btn btn--secondary pillar__action" href="#">Conversar <svg class="pillar__arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                        </article>
+                    </div>
+                </div> 
+            </div>
+        </section>
+        <!-- <section>
+            <div class="container">
+                <div class="row pillar-section">
+                    <div class="col-md-8">
+                        <article class="">.</article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="">.</article>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+    </main>
+
+    <footer class="footer"></footer>
 </body>
 </html>
