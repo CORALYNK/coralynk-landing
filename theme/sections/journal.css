@@ -1,6 +1,6 @@
 /* Journal_Section: the <coralynk-journal> web component below the pillar cards. */
 .journal-section {
-    padding: 80px 0 120px;
+    padding: 0 0 120px;
 }
 .journal-section__header {
     text-align: center;

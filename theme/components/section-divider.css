@@ -1,0 +1,50 @@
+/* Section divider: a round arrow button between two sections. It links to the next one. */
+.section-divider {
+    /* Visible white space above and below the circle. Both sides use this one value. The offsets
+       cancel the 20px bottom margin of the pillar cards above and the blank line space above the
+       first text line of the section below, so the gaps look equal. */
+    --divider-gap: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    margin: calc(var(--divider-gap) - 20px) auto calc(var(--divider-gap) - 4px);
+    border: var(--border-light);
+    border-radius: 50%;
+    background-color: var(--color-white);
+    color: var(--color-purple);
+    box-shadow: var(--shadow-soft);
+    text-decoration: none;
+    transition:
+        box-shadow 150ms ease,
+        color 150ms ease;
+}
+.section-divider:hover,
+.section-divider:focus-visible {
+    color: var(--color-heat-text);
+    box-shadow: var(--shadow-soft-hover);
+}
+.section-divider:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-ring-offset);
+}
+/* The arrow bobs to say there is more below. Motion only for users who have not asked to reduce it. */
+@media (prefers-reduced-motion: no-preference) {
+    .section-divider__arrow {
+        animation: section-divider-bob 1.8s ease-in-out infinite;
+    }
+    .section-divider:hover .section-divider__arrow,
+    .section-divider:focus-visible .section-divider__arrow {
+        animation-play-state: paused;
+    }
+}
+@keyframes section-divider-bob {
+    0%,
+    100% {
+        transform: translateY(-2px);
+    }
+    50% {
+        transform: translateY(3px);
+    }
+}

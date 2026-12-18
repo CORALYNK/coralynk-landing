@@ -16,6 +16,7 @@
 @import url("components/icons.css");
 @import url("components/gradient-text.css");
 @import url("components/reveal.css");
+@import url("components/section-divider.css");
 
 /* 4. Sections, one file each */
 @import url("sections/nav.css");
