@@ -1,0 +1,3 @@
+[submodule "lib/journal"]
+	path = lib/journal
+	url = https://github.com/CORALYNK/coralynk-web-journal.git
