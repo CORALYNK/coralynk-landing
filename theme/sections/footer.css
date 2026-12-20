@@ -1,0 +1,45 @@
+/* Footer: brand and tagline, two link columns, and a copyright line. */
+.footer {
+    background-color: var(--color-white);
+    border-top: var(--border-light);
+    padding: 64px 0 32px;
+}
+.footer__top {
+    row-gap: 40px;
+}
+.footer__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.3em;
+    text-decoration: none;
+}
+.footer__tagline {
+    margin-top: 1rem;
+    max-width: 24rem;
+    font-size: var(--font-size-lg);
+    color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}
+.footer__heading {
+    margin-bottom: 1rem;
+    color: var(--color-purple);
+}
+.footer__links li + li {
+    margin-top: 0.5rem;
+}
+.footer__links a {
+    text-decoration: none;
+    color: color-mix(in srgb, var(--color-ink) 80%, transparent);
+    transition: color 150ms ease;
+}
+.footer__links a:hover,
+.footer__links a:focus-visible {
+    color: var(--color-heat-text);
+}
+.footer__bottom {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: var(--border-light);
+    font-size: var(--font-size-sm);
+    color: color-mix(in srgb, var(--color-ink) 60%, transparent);
+}
