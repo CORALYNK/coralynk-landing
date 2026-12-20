@@ -1,0 +1,184 @@
+/* About page (about.html): intro header, mission, products, values and a closing call to action. */
+
+/* Vertical rhythm for the page. One place to tune the white space between blocks.
+   Mobile values first, larger values from the desktop breakpoint. */
+.about-hero,
+.about-section,
+.about-closing {
+    --about-section-space: 6rem;
+    --about-header-space: 3.5rem;
+}
+@media (min-width: 992px) {
+    .about-hero,
+    .about-section,
+    .about-closing {
+        --about-section-space: 9rem;
+        --about-header-space: 5rem;
+    }
+}
+
+/* Wider side margins than the 15px Bootstrap default, so text never runs close to the screen edge. */
+.about-hero .container,
+.about-section .container,
+.about-closing .container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* The landing hero rules in hero.css target every <header>. These overrides keep the dotted
+   background and flashlight mask but make the block shorter than the full viewport. */
+.about-hero {
+    height: auto;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: calc(80px + var(--about-section-space)) 0 var(--about-section-space);
+}
+.about-hero .about-hero__content {
+    position: relative;
+    z-index: 2;
+    height: auto;
+    text-align: center;
+}
+.about-hero__eyebrow {
+    color: var(--color-purple);
+}
+.about-hero__title {
+    max-width: 18ch;
+    margin: 2rem auto 2.5rem;
+    font-size: clamp(2.5rem, 1.5rem + 4vw, 4.5rem);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    line-height: var(--line-height-tight);
+}
+.about-hero__lead {
+    max-width: 38rem;
+    margin: 0 auto;
+    font-size: var(--font-size-xl);
+    font-weight: lighter;
+    letter-spacing: 0.04em;
+    line-height: 1.75;
+    color: color-mix(in srgb, var(--color-ink) 75%, transparent);
+}
+
+/* Shared section layout */
+.about-section {
+    padding: var(--about-section-space) 0 0;
+}
+.about-section__header {
+    text-align: center;
+    margin-bottom: var(--about-header-space);
+}
+.about-section__eyebrow {
+    color: var(--color-purple);
+}
+.about-section__title {
+    font-size: var(--font-size-h2);
+    font-weight: 500;
+    line-height: var(--line-height-tight);
+    margin: 1.5rem 0 0;
+}
+.about-section__text {
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    color: color-mix(in srgb, var(--color-ink) 75%, transparent);
+}
+.about-section__text + .about-section__text {
+    margin-top: 1.5rem;
+}
+
+/* Mission: heading left, text right on desktop */
+.about-mission {
+    row-gap: 2.5rem;
+}
+/* Hyphenation (Spanish rules, from lang="es") keeps justified lines from opening wide gaps between words */
+.about-mission .about-section__text {
+    text-align: justify;
+    hyphens: auto;
+}
+
+/* Products: two equal-height gradient cards. .card sets the gradient, radius, border and shadow. */
+.about-products {
+    row-gap: 2rem;
+}
+.about-products > li {
+    display: flex;
+}
+.about-product {
+    width: 100%;
+    gap: 1.25rem;
+    padding: 2.5rem 2rem;
+}
+@media (min-width: 992px) {
+    .about-product {
+        padding: 3rem;
+    }
+}
+.about-product__title {
+    font-size: var(--font-size-h3);
+    font-weight: 500;
+    line-height: var(--line-height-tight);
+}
+.about-product__text {
+    max-width: 30rem;
+    line-height: 1.75;
+    color: color-mix(in srgb, var(--color-ink) 75%, transparent);
+}
+.about-product__action {
+    align-self: flex-start;
+    margin-top: auto;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    font-size: var(--font-size-base);
+    color: color-mix(in srgb, var(--color-purple) 75%, var(--color-ink));
+}
+.about-product__action:hover,
+.about-product__action:focus-visible {
+    background-color: var(--color-white);
+}
+
+/* Values: four items, one row on desktop, two columns on tablet */
+.about-values {
+    row-gap: 3.5rem;
+}
+.about-value {
+    text-align: center;
+}
+.about-value__icon {
+    display: block;
+    width: 4rem;
+    height: 4rem;
+    margin: 0 auto 1.5rem;
+    padding: 1rem;
+    border-radius: 50%;
+    background: var(--gradient-card-lavender);
+    color: color-mix(in srgb, var(--color-purple) 75%, var(--color-ink));
+}
+.about-value__title {
+    font-size: var(--font-size-h3);
+    font-weight: 500;
+    line-height: var(--line-height-tight);
+    margin-bottom: 0.75rem;
+}
+.about-value__text {
+    max-width: 15rem;
+    margin: 0 auto;
+    line-height: 1.7;
+    color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}
+
+/* Closing call to action */
+.about-closing {
+    padding: calc(var(--about-section-space) + 1rem) 0 calc(var(--about-section-space) + 2rem);
+    text-align: center;
+}
+.about-closing__text {
+    margin-top: 1.5rem;
+}
+.about-closing__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 3rem;
+}
