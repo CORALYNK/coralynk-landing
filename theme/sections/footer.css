@@ -2,7 +2,7 @@
 .footer {
     background-color: var(--color-white);
     border-top: var(--border-light);
-    padding: 64px 0 32px;
+    padding: calc(64px + 50px) 0 calc(32px + 50px);
 }
 .footer__top {
     row-gap: 40px;
