@@ -105,6 +105,9 @@
     display: flex;
 }
 .about-product {
+    /* Same look as the pillar cards on the landing page: gradient only, no border or shadow */
+    border: 0;
+    box-shadow: none;
     width: 100%;
     gap: 1.25rem;
     padding: 2.5rem 2rem;
@@ -142,7 +145,18 @@
     row-gap: 3.5rem;
 }
 .about-value {
+    --value-color: var(--color-dorphic);
     text-align: center;
+}
+/* One brand color per value, left to right: coral, heat, purple, blue */
+.about-value:nth-child(2) {
+    --value-color: var(--color-heat);
+}
+.about-value:nth-child(3) {
+    --value-color: var(--color-purple);
+}
+.about-value:nth-child(4) {
+    --value-color: var(--color-blue);
 }
 .about-value__icon {
     display: block;
@@ -151,8 +165,13 @@
     margin: 0 auto 1.5rem;
     padding: 1rem;
     border-radius: 50%;
-    background: var(--gradient-card-lavender);
-    color: color-mix(in srgb, var(--color-purple) 75%, var(--color-ink));
+    background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--value-color) 14%, var(--color-white)),
+        color-mix(in srgb, var(--value-color) 30%, var(--color-white))
+    );
+    /* Darker shade of the value color so the line icon stays clearly visible on its tint */
+    color: color-mix(in srgb, var(--value-color) 80%, var(--color-ink));
 }
 .about-value__title {
     font-size: var(--font-size-h3);
@@ -164,6 +183,39 @@
     max-width: 15rem;
     margin: 0 auto;
     line-height: 1.7;
+    color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}
+
+/* Team: one plain card per person (no border, no background). Members share the full container
+   width in equal columns and wrap when a column would get narrower than 15rem, so adding or
+   removing a <li> needs no CSS change. */
+.about-team {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3.5rem 3rem;
+}
+.about-team__member {
+    flex: 1 1 15rem;
+    text-align: center;
+}
+/* Works for the placeholder <div> and for a real <img> (object-fit crops it to the circle) */
+.about-team__portrait {
+    display: block;
+    width: min(100%, 15rem);
+    height: auto;
+    aspect-ratio: 1;
+    margin: 0 auto 1.75rem;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: var(--color-placeholder);
+}
+.about-team__name {
+    font-size: var(--font-size-h3);
+    font-weight: 500;
+    line-height: var(--line-height-tight);
+    margin-bottom: 0.5rem;
+}
+.about-team__role {
     color: color-mix(in srgb, var(--color-ink) 70%, transparent);
 }
 
