@@ -1,6 +1,7 @@
 /* Color tokens. The only file allowed to contain raw hex values. */
 :root {
     /* Brand_Palette */
+    --color-dorphic: #fb8d6c;
     --color-coral: #FB6C74;
     --color-heat: #FE597B;
     --color-purple: #9A66EA;
