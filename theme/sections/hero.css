@@ -6,6 +6,7 @@ header {
     background-image: url("../../assets/img/dotted-white-bg.png");
     background-repeat: repeat;
     height: 100vh;
+    border-bottom: var(--border-light);
 }
 
 header .content {
